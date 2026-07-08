@@ -1,0 +1,830 @@
+[
+  {
+    "id_provincia": "01",
+    "nombre_provincia": "BOCAS DEL TORO",
+    "id_distrito": "01",
+    "nombre_distrito": "BOCAS DEL TORO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "17274",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "01",
+    "nombre_provincia": "BOCAS DEL TORO",
+    "id_distrito": "02",
+    "nombre_distrito": "CHANGUINOLA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "101091",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "01",
+    "nombre_provincia": "BOCAS DEL TORO",
+    "id_distrito": "03",
+    "nombre_distrito": "CHIRIQUÍ GRANDE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "12495",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "01",
+    "nombre_provincia": "BOCAS DEL TORO",
+    "id_distrito": "04",
+    "nombre_distrito": "ALMIRANTE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "28368",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "02",
+    "nombre_provincia": "COCLÉ",
+    "id_distrito": "01",
+    "nombre_distrito": "AGUADULCE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "49005",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "02",
+    "nombre_provincia": "COCLÉ",
+    "id_distrito": "02",
+    "nombre_distrito": "ANTÓN",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "59194",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "02",
+    "nombre_provincia": "COCLÉ",
+    "id_distrito": "03",
+    "nombre_distrito": "LA PINTADA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "29698",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "02",
+    "nombre_provincia": "COCLÉ",
+    "id_distrito": "04",
+    "nombre_distrito": "NATÁ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "19741",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "02",
+    "nombre_provincia": "COCLÉ",
+    "id_distrito": "05",
+    "nombre_distrito": "OLÁ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "6300",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "02",
+    "nombre_provincia": "COCLÉ",
+    "id_distrito": "06",
+    "nombre_distrito": "PENONOMÉ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "104326",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "03",
+    "nombre_provincia": "COLÓN",
+    "id_distrito": "01",
+    "nombre_distrito": "COLÓN",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "240722",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "03",
+    "nombre_provincia": "COLÓN",
+    "id_distrito": "02",
+    "nombre_distrito": "CHAGRES",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "10968",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "03",
+    "nombre_provincia": "COLÓN",
+    "id_distrito": "03",
+    "nombre_distrito": "DONOSO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "12274",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "03",
+    "nombre_provincia": "COLÓN",
+    "id_distrito": "04",
+    "nombre_distrito": "PORTOBELO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "10320",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "03",
+    "nombre_provincia": "COLÓN",
+    "id_distrito": "05",
+    "nombre_distrito": "SANTA ISABEL",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "4111",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "03",
+    "nombre_provincia": "COLÓN",
+    "id_distrito": "06",
+    "nombre_distrito": "OMAR TORRIJOS HERRERA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "3561",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "01",
+    "nombre_distrito": "ALANJE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "18877",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "02",
+    "nombre_distrito": "BARÚ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "56307",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "03",
+    "nombre_distrito": "BOQUERÓN",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "21001",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "04",
+    "nombre_distrito": "BOQUETE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "23562",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "05",
+    "nombre_distrito": "BUGABA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "68870",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "06",
+    "nombre_distrito": "DAVID",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "156498",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "07",
+    "nombre_distrito": "DOLEGA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "37678",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "08",
+    "nombre_distrito": "GUALACA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "9831",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "09",
+    "nombre_distrito": "REMEDIOS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "4388",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "10",
+    "nombre_distrito": "RENACIMIENTO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "22429",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "11",
+    "nombre_distrito": "SAN FÉLIX",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "6881",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "12",
+    "nombre_distrito": "SAN LORENZO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "8031",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "13",
+    "nombre_distrito": "TOLÉ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "13193",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "04",
+    "nombre_provincia": "CHIRIQUÍ",
+    "id_distrito": "14",
+    "nombre_distrito": "TIERRAS ALTAS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "23525",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "05",
+    "nombre_provincia": "DARIÉN",
+    "id_distrito": "01",
+    "nombre_distrito": "CHEPIGANA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "12983",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "05",
+    "nombre_provincia": "DARIÉN",
+    "id_distrito": "02",
+    "nombre_distrito": "PINOGANA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "21523",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "05",
+    "nombre_provincia": "DARIÉN",
+    "id_distrito": "03",
+    "nombre_distrito": "SANTA FE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "19729",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "06",
+    "nombre_provincia": "HERRERA",
+    "id_distrito": "01",
+    "nombre_distrito": "CHITRÉ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "60957",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "06",
+    "nombre_provincia": "HERRERA",
+    "id_distrito": "02",
+    "nombre_distrito": "LAS MINAS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "6642",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "06",
+    "nombre_provincia": "HERRERA",
+    "id_distrito": "03",
+    "nombre_distrito": "LOS POZOS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "6928",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "06",
+    "nombre_provincia": "HERRERA",
+    "id_distrito": "04",
+    "nombre_distrito": "OCÚ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "16116",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "06",
+    "nombre_provincia": "HERRERA",
+    "id_distrito": "05",
+    "nombre_distrito": "PARITA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "9695",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "06",
+    "nombre_provincia": "HERRERA",
+    "id_distrito": "06",
+    "nombre_distrito": "PESÉ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "13009",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "06",
+    "nombre_provincia": "HERRERA",
+    "id_distrito": "07",
+    "nombre_distrito": "SANTA MARÍA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "8724",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "07",
+    "nombre_provincia": "LOS SANTOS",
+    "id_distrito": "01",
+    "nombre_distrito": "GUARARÉ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "12107",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "07",
+    "nombre_provincia": "LOS SANTOS",
+    "id_distrito": "02",
+    "nombre_distrito": "LAS TABLAS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "30440",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "07",
+    "nombre_provincia": "LOS SANTOS",
+    "id_distrito": "03",
+    "nombre_distrito": "LOS SANTOS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "30028",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "07",
+    "nombre_provincia": "LOS SANTOS",
+    "id_distrito": "04",
+    "nombre_distrito": "MACARACAS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "8965",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "07",
+    "nombre_provincia": "LOS SANTOS",
+    "id_distrito": "05",
+    "nombre_distrito": "PEDASÍ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "4942",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "07",
+    "nombre_provincia": "LOS SANTOS",
+    "id_distrito": "06",
+    "nombre_distrito": "POCRÍ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "3025",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "07",
+    "nombre_provincia": "LOS SANTOS",
+    "id_distrito": "07",
+    "nombre_distrito": "TONOSÍ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "8959",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "08",
+    "nombre_provincia": "PANAMÁ",
+    "id_distrito": "02",
+    "nombre_distrito": "BALBOA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "1989",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "08",
+    "nombre_provincia": "PANAMÁ",
+    "id_distrito": "05",
+    "nombre_distrito": "CHEPO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "65588",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "08",
+    "nombre_provincia": "PANAMÁ",
+    "id_distrito": "06",
+    "nombre_distrito": "CHIMÁN",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "3142",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "08",
+    "nombre_provincia": "PANAMÁ",
+    "id_distrito": "08",
+    "nombre_distrito": "PANAMÁ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "1086990",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "08",
+    "nombre_provincia": "PANAMÁ",
+    "id_distrito": "10",
+    "nombre_distrito": "SAN MIGUELITO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "280777",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "08",
+    "nombre_provincia": "PANAMÁ",
+    "id_distrito": "11",
+    "nombre_distrito": "TABOGA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "1089",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "01",
+    "nombre_distrito": "ATALAYA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "17507",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "02",
+    "nombre_distrito": "CALOBRE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "11666",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "03",
+    "nombre_distrito": "CAÑAZAS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "16933",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "04",
+    "nombre_distrito": "LA MESA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "12238",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "05",
+    "nombre_distrito": "LAS PALMAS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "18071",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "06",
+    "nombre_distrito": "MONTIJO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "6784",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "07",
+    "nombre_distrito": "RÍO DE JESÚS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "4822",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "08",
+    "nombre_distrito": "SAN FRANCISCO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "10107",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "09",
+    "nombre_distrito": "SANTA FE",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "18023",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "10",
+    "nombre_distrito": "SANTIAGO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "109605",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "11",
+    "nombre_distrito": "SONÁ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "28244",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "09",
+    "nombre_provincia": "VERAGUAS",
+    "id_distrito": "12",
+    "nombre_distrito": "MARIATO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "5791",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "10",
+    "nombre_provincia": "COMARCA KUNA YALA",
+    "id_distrito": "01",
+    "nombre_distrito": "COMARCA KUNA YALA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "32016",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "11",
+    "nombre_provincia": "COMARCA EMBERÁ",
+    "id_distrito": "01",
+    "nombre_distrito": "CÉMACO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "9547",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "11",
+    "nombre_provincia": "COMARCA EMBERÁ",
+    "id_distrito": "02",
+    "nombre_distrito": "SAMBÚ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "2811",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "01",
+    "nombre_distrito": "BESIKO",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "31422",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "02",
+    "nombre_distrito": "MIRONÓ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "21800",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "03",
+    "nombre_distrito": "MÜNA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "47200",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "04",
+    "nombre_distrito": "NOLE DUIMA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "20709",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "05",
+    "nombre_distrito": "ÑÜRÜM",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "17637",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "06",
+    "nombre_distrito": "KANKINTÚ",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "19751",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "07",
+    "nombre_distrito": "KUSAPÍN",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "17047",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "08",
+    "nombre_distrito": "JIRONDAI",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "25804",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "12",
+    "nombre_provincia": "COMARCA NGÄBE BUGLÉ",
+    "id_distrito": "09",
+    "nombre_distrito": "SANTA CATALINA O CALOVÉBORA (BLEDESHIA)",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "10714",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "13",
+    "nombre_provincia": "PANAMÁ OESTE",
+    "id_distrito": "01",
+    "nombre_distrito": "ARRAIJÁN",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "299079",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "13",
+    "nombre_provincia": "PANAMÁ OESTE",
+    "id_distrito": "03",
+    "nombre_distrito": "CAPIRA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "45629",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "13",
+    "nombre_provincia": "PANAMÁ OESTE",
+    "id_distrito": "04",
+    "nombre_distrito": "CHAME",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "28535",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "13",
+    "nombre_provincia": "PANAMÁ OESTE",
+    "id_distrito": "07",
+    "nombre_distrito": "LA CHORRERA",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "258221",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "13",
+    "nombre_provincia": "PANAMÁ OESTE",
+    "id_distrito": "09",
+    "nombre_distrito": "SAN CARLOS",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "22201",
+    "unidad_medida": "personas"
+  },
+  {
+    "id_provincia": "TOTAL",
+    "nombre_provincia": "TOTAL NACIONAL",
+    "anio_referencia": 2023,
+    "fuente": "Censos de Población y Vivienda Década 2020",
+    "valor": "4064780",
+    "unidad_medida": "personas"
+  }
+]
